@@ -9,7 +9,7 @@ A vibration-series classifier for the make.fun bounty
 One run of `main.py` (Python 3.13 stdlib only) reads a JSON line
 (`timestamps`, `values`) and writes `{"label", "onset_time"}`.
 Dev examples: 100/100. Synthetic stress tests (59 generated cases):
-55/59 label+onset correct.
+57/59 label+onset correct.
 
 ## Method
 
